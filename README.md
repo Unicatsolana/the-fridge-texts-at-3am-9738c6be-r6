@@ -5,16 +5,17 @@
 [![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/Unicatsolana/the-fridge-texts-at-3am-9738c6be-r6/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
 One line, at most 160 characters: the text your fridge sends you at
-3am. The rounds taught a hard lesson: an internal tournament replaced
-a 0.613 entry (open, stare, take nothing, the cheese suspects another
-fridge) with a 0.429 shame scene. This sixth entry keeps the proven
-relational-suspicion mechanism but changes the evidence: not the
-open-stare again, but a stranger's tupperware inside the fridge, her
-name on the lid in marker, and a fridge that wants to be introduced.
-It won a 48-candidate pairwise tournament judged by three personas
-(visual scene, twist/comedy, voice/relatability), then beat the fifth
-entry and the proven first entry head-to-head 2-1 each. The full
-field, rounds, and calibrated prediction are in `CANDIDATES.md`.
+3am. Entry 1 scored 0.613 with the cheese suspecting another fridge.
+Entry 6 kept the suspicion, changed the evidence to a stranger's
+labelled tupperware, and dropped the cheese. This seventh entry
+brings the cheese back on new evidence: the owner measured the
+doorway today and browsed a younger french-door model, so the
+cheese wants custody of the good shelf. It won a 48-candidate
+pairwise tournament judged by three personas (visual scene, twist,
+voice) across six mechanisms none of the earlier rounds used, then
+beat entry 6 and the proven entry 1 head-to-head 2-1 each. The
+full field, rounds, and calibrated prediction are in
+`CANDIDATES.md`.
 
 ## Run
 

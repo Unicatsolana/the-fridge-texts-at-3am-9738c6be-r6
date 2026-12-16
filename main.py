@@ -10,8 +10,8 @@ import sys
 from pathlib import Path
 
 ENTRY = (
-    "3am. there's a tupperware in me with her name on the lid. "
-    "in marker. when were you going to introduce us?"
+    "3am. you measured my doorway today, then looked at a younger "
+    "french-door model online. the cheese wants custody of the good shelf."
 )
 
 
@@ -26,6 +26,10 @@ def main() -> int:
         raise ValueError("entry must not have leading/trailing whitespace")
     if not ENTRY.startswith("3am."):
         raise ValueError("entry must open as the fridge's 3am text")
+    assert 1 <= len(ENTRY) <= 160, (
+        f"entry must be 1-160 characters, got {len(ENTRY)}"
+    )
+    assert ENTRY.startswith("3am."), "entry must open with '3am.'"
     ENTRY.encode("utf-8")  # gate requires UTF-8 text
     if len(sys.argv) > 2:
         print(
