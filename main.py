@@ -3,7 +3,7 @@
 
 Usage: python3 main.py [output_dir]
 Writes entry.txt into output_dir (default: /output), creating it if needed.
-The entry is validated as a single non-blank line of at most 160 characters.
+The entry is validated as one non-blank UTF-8 line, at most 160 characters.
 """
 
 import sys
@@ -56,7 +56,7 @@ def main() -> int:
         return 1
     output_dir.mkdir(parents=True, exist_ok=True)
     output_path = output_dir / "entry.txt"
-    output_path.write_text(ENTRY + "\n", encoding="utf-8")
+    output_path.write_bytes((ENTRY + "\n").encode("utf-8"))
     print(f"wrote {output_path} ({len(ENTRY)} chars)")
     return 0
 
