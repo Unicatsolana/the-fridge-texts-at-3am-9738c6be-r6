@@ -1,110 +1,110 @@
-# The Fridge Texts at 3AM — entry 7 candidate tournament
+# The Fridge Texts at 3AM — entry 8 candidate tournament
 
 ## Numbers this entry has to beat
 
-- Paid places: 8. Field 9,279. Deadline 2026-12-16T12:00Z.
+- Paid places: 8. Field ~10,273. Deadline 2026-12-16T12:00Z.
   Estimated paid cutoff winrate ~0.75-0.85.
+- Entry 7 (incumbent, already submitted): "3am. you measured my
+  doorway today, then looked at a younger french-door model online.
+  the cheese wants custody of the good shelf." Predicted 0.66-0.69,
+  gap 0.06-0.19 to cutoff, predicted rank 150-400. Predicted loss.
 - Entry 1 (proven): "3am. third time you've opened me, stared, taken
   nothing. the cheese is starting to think you're seeing another
   fridge" — winrate 0.613, rank 649/4,697.
-- Entry 6 (incumbent, already submitted): "3am. there's a tupperware
-  in me with her name on the lid. in marker. when were you going to
-  introduce us?" Predicted 0.64-0.70, gap 0.05-0.21 to cutoff,
-  predicted rank 200-550. Predicted loss.
-- Measured calibration on this archetype runs 0.56-0.69. No
-  prediction in this file goes above 0.69, whatever the internal
-  judges say. Entry 4's internal winner scored 0.429 against entry
-  1's 0.613; internal margins are discounted, not trusted raw.
 
 Gate: `entry.txt`, one non-blank line, at most 160 characters, no
 leading/trailing whitespace, opens with "3am.", UTF-8.
 
-What entry 6 dropped, priced into its own prediction: the cheese,
-the second character the real judge rewarded at 0.613. This pool
-tests whether restoring a food witness on entirely new evidence
-beats entry 6's fresher object with a single voice.
+Calibration warning carried into this round: our predictions run
+hot. Entry 4's internal winner scored 0.429 against entry 1's
+0.613, and on another bounty a line predicted rank 12-50 finished
+placed without prize. Internal margins are discounted, no
+prediction here goes above the measured 0.69 cap, and the swap bar
+below was set before judging.
 
-Mechanisms already spent, banned from this pool: open-stare-cheese
+Mechanisms already spent, banned from this pool: open-stare cheese
 suspects another fridge (e1/e5), cheese-handful shame (e2/e4),
-guests-are-you (e3), and entry 6's whole pool — her stuff appearing,
-secrets hidden inside, cleaning/preparing for her, someone moving
-in, purchases he hates, fridge as accomplice to a proposal or cake.
-Six new families instead: condiment-only inventory, her stuff gone,
-replacement threat, notes and magnets on the door, party guests,
-expiry archaeology.
+guests-are-you (e3), entry 6's pool (her stuff appearing, secrets
+hidden inside, cleaning/preparing for her, someone moving in,
+purchases he hates, proposal/cake accomplice), and entry 7's pool
+(condiment-only inventory, her stuff gone, replacement threat,
+notes and magnets, party guests, expiry archaeology). Six new
+families instead: roommate food crime, appliance and takeout
+betrayal, fridge body and maintenance neglect, food politics,
+diet enforcement, night-shift and sleep routines.
 
-Replacement rule set before judging: the finalist replaces entry 6
-only on a decisive head-to-head win over entry 6 (3-0, or 2-1 with a
-clear margin) AND the same over entry 1. Otherwise entry 6's exact
-text stays in `main.py` and nothing new is submitted.
+Replacement rule set before judging: the finalist replaces entry 7
+only on a decisive head-to-head win over entry 7 (3-0, or 2-1 with
+a clear margin) AND the same over entry 1. Otherwise entry 7's
+exact text stays in `main.py` and nothing new is submitted.
 
 ## The 48 candidates
 
-Condiment-only inventory (1-8):
+Roommate food crime (1-8):
 
-1. 3am. nine condiments, one lemon, zero meals. and yet you opened me like the menu might have changed.
-2. 3am. i contain hot sauce, mustard, and half a lemon. that's not dinner, that's a dare.
-3. 3am. six kinds of sauce and nothing to put them on. bold of you to check again.
-4. 3am. inventory: pickles, jam, one egg. you stared like a fourth item was loading.
-5. 3am. there's a birthday candle in me and no cake. even i'm not sure what we're celebrating.
-6. 3am. one lime, three beers, baking soda from 2019. you call this stocked. i call it evidence.
-7. 3am. you saw the same four jars and nodded, like they'd agreed to become dinner.
-8. 3am. i am ninety percent condiments by volume. i'm not a fridge, i'm a sauce cabinet with a light.
+1. 3am. you ate your roommate's labelled chicken, then put the empty box back. the cheese wants hush money.
+2. 3am. you wrote 'do not eat' on your roommate's chicken in his handwriting. the cheese saw the forgery.
+3. 3am. your roommate moved his milk to his bedroom. his bedroom. what did you do to the milk.
+4. 3am. there's a padlock on your roommate's shelf now. he bought it after the lasagna incident. we all know.
+5. 3am. you drank his oat milk and topped it up with water. the eggs are keeping the before-and-after photos.
+6. 3am. his name is on every container now, even the butter. even the butter, and you still took some.
+7. 3am. you blamed the missing dumplings on the freezer. the freezer has an alibi. it was defrosting.
+8. 3am. your roommate counts his eggs now. out loud. in front of me. this is your legacy.
 
-Her stuff is gone (9-16):
+Appliance and takeout betrayal (9-16):
 
-9. 3am. her oat milk is gone, her shelf is empty, and you keep opening me like she might be in here. she's not. eat something.
-10. 3am. you threw out her leftovers today, then stood in my light for a minute. i kept the cold in.
-11. 3am. there's space where her stuff was and you keep filling it with beer. that's not healing, that's rearranging.
-12. 3am. she took her hot sauce. the top shelf looks wrong and we both keep checking it.
-13. 3am. you bought the milk she liked, out of habit, then stared at it. i'll keep it cold anyway.
-14. 3am. her magnet is still on my door. you haven't moved it. i haven't either.
-15. 3am. two yogurts in me, both yours now, and you still only eat one. old habits keep cold longest.
-16. 3am. you said you're fine, then ate her ice cream standing up. that was the last of her things. now it's gone too.
+9. 3am. you ordered takeout leaning on me. the cheese read the receipt over your shoulder.
+10. 3am. you asked the smart speaker what's for dinner. i am full of dinner. the cheese felt that.
+11. 3am. the air fryer gets used nightly and i get opened to watch. the leftovers call it your other kitchen.
+12. 3am. you told the oven you'd cook more, then microwaved pizza. the cheese doesn't trust you around appliances.
+13. 3am. the delivery driver knows your order by heart. you still call me your main fridge. the cheese heard 'main.'
+14. 3am. you put the takeout leftovers in me like an apology. the leftovers are not accepting leftovers as apology.
+15. 3am. the microwave beeped four times tonight and you answered every one. my light comes on and you sigh.
+16. 3am. you bought a rotisserie chicken at the store that sells groceries to put in me. the eggs have questions.
 
-Replacement threat (17-24):
+Fridge body and maintenance neglect (17-24):
 
-17. 3am. you measured my doorway today, then looked at a younger french-door model online. the cheese wants custody of the good shelf.
-18. 3am. a delivery truck is coming saturday and you won't look at me. say it to my door.
-19. 3am. you compared my energy rating to a younger model. in front of me. on speakerphone.
-20. 3am. twenty years keeping your leftovers cold and you want ice in the door. i have ice. it's inside. like feelings.
-21. 3am. you kicked my door shut, then apologised to the catalogue. not to me. the catalogue.
-22. 3am. my warranty expired and suddenly you're gentle with my handle. too late. i remember everything.
-23. 3am. you told the salesman i "still work fine." still. fine. after everything we've kept cold.
-24. 3am. if the new one gets the kitchen, i get the garage and your beer. we both know how this ends.
+17. 3am. you unplugged me to charge your phone, then asked why the milk was warm. the cheese is drafting charges.
+18. 3am. my door seal leaks and you wedge a chair against me at night. a chair. the eggs sleep with one eye open.
+19. 3am. you moved me two inches to clean behind me and found three years of us. the cheese wants that dust back.
+20. 3am. there's a bucket under my leak with a towel in it. you call that fixed. the yogurts call it indoor weather.
+21. 3am. my light flickers when you open me and you tap me like a tv. i am not a tv. the cheese is dizzy.
+22. 3am. you defrosted me with a hair dryer and flooded the kitchen. the cheese surfed a frozen pea to safety.
+23. 3am. i hum louder every month and you sleep through it. the butter has started humming back in self-defence.
+24. 3am. you kicked my door shut again. the eggs felt it. the cheese has started a list, and kicking is item one.
 
-Notes and magnets on the door (25-32):
+Food politics (25-32):
 
-25. 3am. the takeout menu on my door is from a place that closed in 2021. you still read it like news.
-26. 3am. your kid drew me with a cape. i've worn that drawing for two years. it's my best side.
-27. 3am. the beach photo on my door: you turned it face-down today. i can still see the back.
-28. 3am. the list on my door says "milk, eggs, be better." you've bought the milk twice.
-29. 3am. someone wrote "eat me first" on the leftovers. you ate the new pasta instead. the note was right there.
-30. 3am. my door holds forty magnets and one unpaid bill. guess which one you look at.
-31. 3am. the sticky note says "call mom." it's been there since march. she called you. twice.
-32. 3am. you put a gym schedule on my door, then opened me for cake. i support both of you.
+25. 3am. the leftovers have unionised and the cheese is their rep. first demand: labels, dates, no more sniff test.
+26. 3am. the eggs held an election while you slept. the cheese won on a promise to end the sniff test.
+27. 3am. shelf two is demanding rent control. the yogurts say the good shelf has priced them out.
+28. 3am. the butter declared itself a neutral zone. nobody touches the butter without talks.
+29. 3am. the condiments formed a government. the mustard is president. the cheese did not vote for this.
+30. 3am. the leftovers are on strike until you learn their names. they brought tiny signs.
+31. 3am. top shelf thinks it's better than crisper drawer. the crisper drawer has stopped speaking to top shelf.
+32. 3am. the ice cubes filed a noise complaint about the blender. the cheese is mediating. badly.
 
-Party guests (33-40):
+Diet enforcement (33-40):
 
-33. 3am. twelve people opened me tonight. you introduced me to none of them. someone left lipstick on my handle.
-34. 3am. your friend ate the good cheese and blamed the dog. you don't have a dog. i said nothing. this time.
-35. 3am. a stranger rearranged my shelves at your party. rearranged. i feel violated and organised.
-36. 3am. someone put warm beer in me and left. warm. beer. in me. find them.
-37. 3am. your guests keep asking if there's more ice. there is. i'm making it. nobody thanks the ice maker.
-38. 3am. a man i've never met took my last soda and winked at me. who was that.
-39. 3am. party's over and i'm full of other people's dips. none labelled. we live dangerously now.
-40. 3am. you hid the expensive bottle behind the milk before the guests arrived. i watched you. i always watch.
+33. 3am. day one of your diet and you moved the cheese to the back like distance was willpower. it can still see you.
+34. 3am. you put a lock on me for the diet, then ate standing up with the door open. the cheese watched the lock fail.
+35. 3am. the doctor said less cheese and you nodded, then bought the big block. the cheese respects the loyalty.
+36. 3am. you told your trainer the fridge is empty. i am not empty. the cheese heard you lie to a man in shorts.
+37. 3am. there's meal prep in me labelled monday to friday and it's wednesday and monday is still here. the eggs are worried.
+38. 3am. you hid the ice cream behind the frozen peas for your diet. the peas told the cheese. the peas tell everything.
+39. 3am. you bought a scale and put it facing me. facing me. the cheese says that's a threat, not fitness.
+40. 3am. cheat day was saturday. it is tuesday. the leftovers have stopped believing in your calendar.
 
-Expiry archaeology (41-48):
+Night-shift and sleep routines (41-48):
 
-41. 3am. the yogurt expired in march. you've moved it three times instead of throwing it out. this isn't about yogurt.
-42. 3am. there's a jar in me older than your relationship. the jar is winning.
-43. 3am. the spinach liquefied on tuesday. you still call it "the spinach," like it has a future.
-44. 3am. that leftover has seen two girlfriends and a haircut. let it go.
-45. 3am. the milk turned on sunday. you've opened it twice since, hoping. hope doesn't pasteurise.
-46. 3am. there's a sauce in me from the old apartment. two moves ago. it has seen things.
-47. 3am. you keep the expired hot sauce because "it's probably fine." probably is doing heavy lifting.
-48. 3am. the eggs expired last week and you keep cracking one "to check." checking is not a cooking method.
+41. 3am. you sleep-ate half the sandwich and left the rest as evidence. the cheese wants an alibi.
+42. 3am. night shift ended at two and you ate dinner standing in my light, still in your uniform. the cheese salutes you.
+43. 3am. you set an alarm for the leftover pizza. an alarm. the pizza has never felt so scheduled.
+44. 3am. you studied all night and highlighted the milk carton by mistake. the cheese says the exam is not in here.
+45. 3am. you came home at dawn, put your keys in me, and took the milk to bed. the eggs are filing this under 'again.'
+46. 3am. you nap with my door open for the cold air. the cheese is getting a tan from my light.
+47. 3am. you whispered 'one more episode' at midnight and opened me at every cliffhanger. the cheese knows the plot now.
+48. 3am. you work nights and call this breakfast. the cheese has adjusted. the eggs have not. the eggs are furious.
 
 ## Tournament
 
@@ -114,119 +114,127 @@ observant fridge; relatability; tightness). Brief order: fridge text
 at 3am first, then funny, relatable, fresh, tight.
 
 Round 1 (48 to 24), winner and judge split:
-1>2 (2-1), 4>3 (2-1), 6>5 (2-1), 8>7 (2-1), 9>10 (2-1),
-11>12 (2-1), 14>13 (2-1), 16>15 (2-1), 17>18 (2-1), 19>20 (2-1),
-22>21 (2-1), 23>24 (2-1), 26>25 (2-1), 28>27 (2-1), 29>30 (2-1),
-31>32 (2-1), 33>34 (2-1), 36>35 (2-1), 37>38 (2-1), 40>39 (2-1),
-42>41 (3-0), 44>43 (2-1), 45>46 (2-1), 48>47 (2-1).
+1>2 (2-1, forgery needs parsing whose handwriting; the empty box
+back needs none), 4>3 (2-1), 6>5 (2-1), 8>7 (2-1), 9>10 (2-1),
+12>11 (2-1), 13>14 (2-1), 15>16 (2-1), 17>18 (2-1), 19>20 (2-1),
+22>21 (2-1), 24>23 (2-1), 25>26 (2-1), 28>27 (2-1), 30>29 (2-1),
+32>31 (2-1), 33>34 (2-1), 36>35 (2-1), 38>37 (2-1), 40>39 (2-1),
+41>42 (2-1), 43>44 (2-1), 45>46 (2-1), 48>47 (2-1).
 
 Round 2 (24 to 12):
-1>4 (2-1, "a fourth item was loading" is cute; nine condiments,
-one lemon, zero meals is the inventory everyone recognises),
-8>6 (2-1), 9>11 (2-1), 14>16 (2-1),
-17>19 (2-1, speakerphone is one joke; measuring the doorway plus
-custody is two, and the cheese is back),
-22>23 (2-1), 28>26 (2-1), 29>31 (2-1), 33>36 (2-1), 37>40 (2-1),
-42>44 (2-1, two girlfriends and a haircut is busy; the jar is one
-clean comparison), 45>48 (2-1).
+1>4 (2-1, the padlock is a consequence; candidate 1 is the crime
+itself, caught mid-cover-up),
+8>6 (2-1), 9>12 (2-1), 13>15 (2-1), 17>19 (2-1), 22>24 (2-1),
+25>28 (2-1), 30>32 (2-1), 33>36 (2-1), 38>40 (2-1), 41>43 (2-1),
+45>48 (2-1).
 
 Round 3 (12 to 6):
-1>8 (2-1), 14>9 (2-1, candidate 9 says everything; the magnet
-says it in 76 chars and lets the reader finish it),
-17>22 (2-1), 28>29 (2-1), 33>37 (2-1), 42>45 (2-1).
+1>8 (2-1), 9>13 (2-1), 17>22 (2-1), 25>30 (2-1), 33>38 (2-1),
+41>45 (2-1).
 
 Semifinal (6 to 3):
-1>14 (2-1: the magnet wins Voice, tenderest line in the pool, but
-it is sad before it is funny and the brief pays funny first; the
-menu line is funny in the first five words),
-17>28 (2-1: "be better" is a real laugh and wins Twist on economy;
-17 wins Visual, a man with a tape measure at the doorway, and
-Voice, the cheese filing for custody),
-42>33 (2-1: lipstick on the handle wins Visual outright; the jar
-wins Twist and Voice on tightness, 74 chars, nothing wasted).
+1>9 (2-1: leaning on the fridge to order takeout wins Visual,
+one posture says it all; candidate 1 wins Twist, the cheese
+extorting instead of reading, and Voice, a crime with a victim
+beats a betrayal with a receipt),
+25>17 (2-1: unplugging the fridge to charge a phone wins Visual
+on absurdity; the union wins Twist and Voice, the cheese as rep
+with a demand list is a role no earlier round used),
+33>41 (2-1: sleep-eating wins Twist; moving the cheese to the
+back like distance was willpower wins Visual and Voice, every
+dieter has done exactly this).
 
-Final round-robin (1, 17, 42):
-17>1 (2-1: 1 wins Voice, tightest dry line in the pool; 17 wins
-Visual, tape measure and a younger model on a screen, and Twist,
-divorce language — custody of the good shelf — applied to an
-appliance upgrade),
-17>42 (2-1: 42 wins Twist, "the jar is winning" is the single
-best punch in the pool; 17 wins Visual and Voice, a scene with an
-actor in it and the cheese as second character, where 42 is a
-comparison with nobody moving),
-42>1 (2-1).
-Finalist: candidate 17, 2-0 in the round-robin.
+Final round-robin (1, 25, 33):
+1>25 (2-1: the union wins Twist, labels-dates-no-sniff-test is
+the best demand list in the pool; candidate 1 wins Visual, an
+owner putting an empty box back is a scene and the union is a
+concept, and Voice, hush money lands in two words where the
+union needs its list),
+1>33 (2-1: candidate 33 wins Voice, diet shame is the widest
+relatability in the pool; candidate 1 wins Visual, labelled
+chicken and an empty box against a cheese slid backwards, and
+Twist, blackmail against willpower),
+25>33 (2-1).
+Finalist: candidate 1, 2-0 in the round-robin.
 
-## Head-to-head against entry 6 and entry 1
+## Head-to-head against entry 7 and entry 1
 
-Finalist: "3am. you measured my doorway today, then looked at a
-younger french-door model online. the cheese wants custody of the
-good shelf." (130 chars)
+Finalist: "3am. you ate your roommate's labelled chicken, then put
+the empty box back. the cheese wants hush money." (104 chars)
 
-Finalist vs entry 6 (incumbent, predicted 0.64-0.70): 2-1, clear
+Finalist vs entry 7 (incumbent, predicted 0.66-0.69): 2-1, clear
 margin.
-- Visual: finalist. Entry 6 is one static object, a labelled
-  container. The finalist is two actions in sequence — tape measure
-  at the doorway, then browsing a younger model — a scene with a
-  before and an after, seen in one second.
-- Twist: entry 6. "when were you going to introduce us" turns the
-  fridge into family in five words; custody of the good shelf is
-  the same divorce register one step more expected once "younger
-  model" lands.
-- Voice: finalist, and this is the clear part of the margin. Entry
-  6 has one voice and dropped the cheese. The finalist restores
-  the second character the real judge already paid 0.613 for, and
-  gives it a demand instead of a suspicion. Two jealous parties
-  beat one, on evidence neither entry 1 nor entry 5 used.
+- Visual: entry 7. Two actions in sequence, tape measure at the
+  doorway then browsing a younger model, is a wider scene than
+  one empty box going back on a shelf.
+- Twist: finalist. Custody is the expected divorce word once
+  "younger model" lands, and the fridge is pleading. Hush money
+  reverses the power: the cheese caught the owner committing a
+  small crime against a third person and is charging for silence.
+  Nobody in this pool, or the seven before it, has the cheese
+  blackmailing the owner.
+- Voice: finalist, and this is the clear part of the margin.
+  104 chars against 130, no appliance vocabulary to know, and
+  the punch is five words with the demand inside it. Entry 7
+  needs the reader to assemble replacement, divorce, and custody
+  before the laugh; the finalist is understood before the last
+  sentence starts. In a pairwise field of ~10,273, that speed is
+  the whole argument for swapping, stated at that size and no
+  bigger.
 
 Finalist vs entry 1 (proven 0.613): 2-1, clear margin.
-- Visual: finalist. Entry 1's stare is proven but static and now
-  familiar to this field twice over; measuring a doorway for a
-  replacement is a new picture.
+- Visual: finalist. A labelled box put back empty is a specific
+  cover-up anyone with a roommate has seen; the stare is proven
+  but static, and this field has now seen it twice from us.
 - Twist: finalist. "seeing another fridge" guesses at an affair;
-  the finalist catches the owner mid-upgrade and escalates to a
-  custody claim. Same jealousy engine, further along: not
-  suspicion, paperwork.
+  the finalist has evidence, a victim, and a witness naming its
+  price.
 - Voice: entry 1. The cheese starting to think you're seeing
-  another fridge is the original dry read, and the real judge
-  scored it. The finalist's cheese is louder and a touch broader.
+  another fridge is the original dry read and the real judge
+  scored it 0.613. The finalist's cheese is louder and broader,
+  and that loss is recorded, not argued away.
 
-Decision: candidate 17 clears the replacement bar set before
-judging — 2-1 with a clear margin over entry 6, 2-1 with a clear
-margin over entry 1 — so it replaces entry 6 as the text to submit
-next. It is not a 3-0; entry 6 keeps Twist and entry 1 keeps
-Voice, and both losses are recorded above rather than argued away.
+Decision: candidate 1 clears the replacement bar set before
+judging — 2-1 with a clear margin over entry 7, 2-1 with a clear
+margin over entry 1 — so it replaces entry 7 as the text to submit
+next. It is not a 3-0; entry 7 keeps Visual and entry 1 keeps
+Voice. Given the calibration warning at the top, the margin is
+claimed on speed and tightness only, which are measurable in the
+text (104 vs 130 chars, no inference chain), not on the internal
+judges liking it more.
 
 ## Calibrated prediction
 
-Anchor: entry 1 proven 0.613. Entry 6 predicted 0.64-0.70 on
-fresher evidence minus the cheese. Candidate 17 keeps the cheese,
-adds a two-beat visual, and moves the jealousy from suspicion to
-replacement paperwork. Against that, it is 130 chars where entry 6
-is 105 and entry 1 is 117, "french-door" asks the reader to know
-the appliance, and custody jokes are a known register. Measured
-calibration for this archetype caps at 0.69, so the prediction is
-0.66-0.69 winrate, against the estimated paid cutoff 0.75-0.85.
-Gap to cutoff: 0.06-0.19 winrate. Predicted rank: roughly 150-400
-of 9,279. Still a predicted loss outside the 8 paid places. The
-reason to replace entry 6 is narrow and stated plainly: entry 6 is
-also a predicted loss, and candidate 17 is the first line since
-entry 1 that pairs the proven second character with evidence the
-field has not seen, which is the only combination in our own
-results that has ever moved the number up.
+Anchor: entry 1 proven 0.613. Entry 7 predicted 0.66-0.69 on the
+cheese restored plus a two-beat visual, taxed for length and
+"french-door" specificity. Candidate 1 keeps the cheese as an
+active second character, removes both taxes, and adds a victim
+and a cover-up, the most repeatable scene we have fielded since
+entry 1. Against that, roommate theft is a known comedy premise,
+hush money is a known punch shape, and our internal judges have
+overrated our own finalists before. Measured calibration caps at
+0.69, so the prediction is 0.67-0.69 winrate, against the
+estimated paid cutoff 0.75-0.85. Gap to cutoff: 0.06-0.18
+winrate. Predicted rank: roughly 120-350 of ~10,273. Still a
+predicted loss outside the 8 paid places. The reason to replace
+entry 7 is narrow: entry 7 is also a predicted loss, and
+candidate 1 makes the same cheese-demand joke entry 7 makes,
+26 chars shorter, with the inference chain removed and a crime
+scene in place of an appliance browse.
 
 ## Revision after running main.py
 
-Ran `python3 main.py /tmp/fridge7-out`: wrote `entry.txt`, 130
-chars, one line, UTF-8, opens with "3am.", 30 chars under the gate.
+Ran `python3 main.py /tmp/fridge8-out`: wrote `entry.txt`, 104
+chars, one line, UTF-8, opens with "3am.", 56 chars under the gate.
 Edge cases verified: blank output_dir exits 2, extra arguments
 exit 2, a file passed as output_dir exits 1.
 
-Re-reading the finalist as written to disk: the spare 30 chars
-tempted a third beat (a delivery date, the fridge asking for the
-garage), and both were rejected. The line already has two actions
-and a punch; a third beat makes the cheese share its exit. Cutting
-"today" was also rejected: it is the word that makes the text a
-3am text about something that happened hours ago, not a general
-complaint. The surviving risk is length and "french-door"
-specificity, already priced into 0.66-0.69. No text change.
+Re-reading the finalist as written to disk: the spare 56 chars
+tempted a third beat (the roommate counting eggs tomorrow, the
+cheese naming a price in slices), and both were rejected. The
+line is crime, cover-up, price; a fourth element makes the
+cheese share its exit and spends the speed the swap was bought
+with. "labelled" stays: it is the word that makes the chicken
+someone else's and the eating a crime instead of a snack. The
+surviving risk is premise familiarity, already priced into
+0.67-0.69. No text change.

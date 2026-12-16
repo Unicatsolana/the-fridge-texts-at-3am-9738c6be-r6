@@ -10,8 +10,8 @@ import sys
 from pathlib import Path
 
 ENTRY = (
-    "3am. you measured my doorway today, then looked at a younger "
-    "french-door model online. the cheese wants custody of the good shelf."
+    "3am. you ate your roommate's labelled chicken, then put the "
+    "empty box back. the cheese wants hush money."
 )
 
 
